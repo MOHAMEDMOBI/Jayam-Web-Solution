@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+.navbar{
+    padding: 10px 15px;
+}
+.btn-color{
+  font-weight: bold;
+    background-color: #ffc107;
+    color:#fff;
+    padding: 10px 15px;
+}
+.btn-color:hover{
+    background-color: #ab8923;
+    color:#fff;
+}
+.btn-1{
+    color:#fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.des-link{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color:black;
+    font-weight:700;
+}
+.des-link:hover{
+    color: #ab8923;
+}
+
+.color{
+    color:#212529;
+}
+.color-2{
+  color: #212529;
+}
+.btn-color-2{
+  background-color: #212529;
+  width: 100%;
+  padding: 10px;
+  color: #fff;
+  font-weight: bold;
+}
+.btn-color-2:hover{
+  background-color: #404447;
+   color: #fff;
+}
+.text-justify{
+    text-align: justify;
+}
+.box-shadow{
+  box-shadow: 0 0 5px #404447;
+  padding: 1rem;
+}
+.admin-sidebar{
+  width: 200px;
+  height: 600px;
+}
+.ul-list li{
+    list-style: none;
+    padding: 5px;
+    cursor: pointer;
+   border-bottom: 1px solid #9da6ad;
+    width: 100%;
+    margin-top: 5px;
+}
+.ul-list li:hover{
+     background-color: #404447;
+}
